@@ -39,7 +39,7 @@ Total: **17,213** lines of code across **107** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,586 · **Forks**: 237 · **Open issues**: 80 · **Contributors**: 25
+- **Stars**: 1,587 · **Forks**: 237 · **Open issues**: 80 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Total: **17,213** lines of code across **107** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 7 | 3 | 0 | 3 | 4 | 77 |
-| last720d | 2024-12-16 | 62 | 60 | 0 | 59 | 18 | 231 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 7 | 3 | 0 | 3 | 4 | 77 |
+| last720d | 2024-12-18 | 62 | 60 | 0 | 59 | 18 | 231 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for mcphost lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:44Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:02:36Z._
