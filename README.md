@@ -49,12 +49,12 @@ Total: **17,213** lines of code across **107** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 7 | 3 | 0 | 2 | 4 | 77 |
-| last720d | 2024-12-25 | 62 | 58 | 0 | 57 | 18 | 225 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 7 | 3 | 0 | 2 | 4 | 77 |
+| last720d | 2024-12-26 | 62 | 58 | 0 | 57 | 18 | 225 |
 
 ## Release assets
 
@@ -67,6 +67,15 @@ Total: **17,213** lines of code across **107** files in the top 5 languages.
 | [mcphost_Linux_x86_64.tar.gz](https://github.com/mark3labs/mcphost/releases/download/v0.34.0/mcphost_Linux_x86_64.tar.gz) | 14.2 MiB | `native/linux/x64` |
 | [mcphost_Windows_x86_64.zip](https://github.com/mark3labs/mcphost/releases/download/v0.34.0/mcphost_Windows_x86_64.zip) | 14.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/mcphost). **6** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.34.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.34.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mcphost lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mcphost` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +85,4 @@ Install metadata for mcphost lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:45:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:48:00Z._
