@@ -101,10 +101,22 @@
     - mcphost-fish-completion
   visiblename: mcphost
   version: 0.34.0
-  origversion: 0.34.0-11.2
+  origversion: 0.34.0-12.1
   status: newest
   summary: A CLI host application for the Model Context Protocol (MCP)
   licenses:
     - MIT and Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause
   categories:
     - Unspecified
+- repo: vaur
+  srcname: mcphost
+  binname: mcphost
+  visiblename: mcphost
+  version: 0.34.0
+  origversion: 0.34.0+beta.1-1
+  status: newest
+  summary: A CLI host application that enables Large Language Models (LLMs) to interact with external tools through the Model Context Protocol (MCP)
+  maintainers:
+    - repsac@aur
+  licenses:
+    - MIT
